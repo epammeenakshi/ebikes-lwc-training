@@ -17,6 +17,17 @@
                 ></lightning-slider>
             </section>
             <section>
+                <lightning-input
+                    label="Min Year"
+                    type="number"
+                    min="2000"
+                    max="2030"
+                    step="1"
+                    value={minYear}
+                    onchange={handleMinYearChange}
+                ></lightning-input>
+            </section>
+            <section>
                 <h1>Category</h1>
                 <template lwc:if={categories.data}>
                     <template
